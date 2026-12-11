@@ -91,6 +91,8 @@ TOOL_IMPORTS = {
     
     # Search Tools
     "duck_duck_go_search": lambda: _import_tool("quantalogic.tools", "DuckDuckGoSearchTool"),
+    "aimlapi_search": lambda: _import_tool("quantalogic.tools", "AimlApiSearchTool"),
+    "aimlapi_fetch": lambda: _import_tool("quantalogic.tools", "AimlApiFetchTool"),
     "wikipedia_search": lambda: _import_tool("quantalogic.tools", "WikipediaSearchTool"),
     "google_news": lambda: _import_tool("quantalogic.tools.google_packages", "GoogleNewsTool"),
     "search_definition_names": lambda: _import_tool("quantalogic.tools", "SearchDefinitionNames"),
@@ -212,6 +214,8 @@ def create_custom_agent(
         # Simple tools without parameters
         "download_http_file": lambda _: create_tool_instance(TOOL_IMPORTS["download_http_file"]()),
         "duck_duck_go_search": lambda _: create_tool_instance(TOOL_IMPORTS["duck_duck_go_search"]()),
+        "aimlapi_search": lambda _: create_tool_instance(TOOL_IMPORTS["aimlapi_search"]()),
+        "aimlapi_fetch": lambda _: create_tool_instance(TOOL_IMPORTS["aimlapi_fetch"]()),
         "write_file": lambda _: create_tool_instance(TOOL_IMPORTS["write_file"]()),
         "file_tracker": lambda _: create_tool_instance(TOOL_IMPORTS["file_tracker"]()),
         "task_complete": lambda _: create_tool_instance(TOOL_IMPORTS["task_complete"]()),
