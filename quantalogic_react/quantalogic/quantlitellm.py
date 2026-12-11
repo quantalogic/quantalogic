@@ -49,6 +49,12 @@ PROVIDERS = {
         base_url="https://deepseek-r1-distill-llama-70b.endpoints.kepler.ai.cloud.ovh.net/api/openai_compat/v1",
         env_var="OVH_API_KEY",
     ),
+    "aimlapi": ModelProviderConfig(
+        prefix="aimlapi/",
+        provider="openai",
+        base_url="https://api.aimlapi.com/v1",
+        env_var="AIMLAPI_API_KEY",
+    ),
 }
 
 

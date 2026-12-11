@@ -3,6 +3,7 @@
 
 # Direct imports of tools
 from .agent_tool import AgentTool
+from .aimlapi_search_tool import AimlApiFetchTool, AimlApiSearchTool
 from .download_http_file_tool import DownloadHttpFileTool
 from .duckduckgo_search_tool import DuckDuckGoSearchTool
 from .edit_whole_content_tool import EditWholeContentTool
@@ -44,6 +45,8 @@ except ImportError:
 # Define __all__ to control what gets imported with `from quantalogic.tools import *`
 __all__ = [
     'AgentTool',
+    'AimlApiFetchTool',
+    'AimlApiSearchTool',
     'DownloadHttpFileTool',
     'DuckDuckGoSearchTool',
     'EditWholeContentTool',

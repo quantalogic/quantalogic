@@ -57,6 +57,21 @@ model_info = {
         max_output_tokens=8 * 1024,
         max_input_tokens=1024 * 64,
     ),
+    "aimlapi/deepseek/deepseek-chat": ModelInfo(
+        model_name="aimlapi/deepseek/deepseek-chat",
+        max_output_tokens=8 * 1024,
+        max_input_tokens=1048576,
+    ),
+    "aimlapi/openai/gpt-4o-mini": ModelInfo(
+        model_name="aimlapi/openai/gpt-4o-mini",
+        max_output_tokens=16 * 1024,
+        max_input_tokens=128000,
+    ),
+    "aimlapi/google/gemini-2.5-flash": ModelInfo(
+        model_name="aimlapi/google/gemini-2.5-flash",
+        max_output_tokens=64 * 1024,
+        max_input_tokens=1000000,
+    ),
     "gemini/gemini-2.0-flash": ModelInfo(
         model_name="gemini/gemini-2.0-flash",
         max_input_tokens=1000000,

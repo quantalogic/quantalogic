@@ -215,6 +215,8 @@ The React agent includes a comprehensive set of tools:
 
 ### Search & Information
 - `DuckDuckGoSearchTool`: Web search
+- `AimlApiSearchTool`: Web search via the AI/ML API Toolbox (needs `AIMLAPI_API_KEY`)
+- `AimlApiFetchTool`: Read a web page as Markdown via the AI/ML API Toolbox (needs `AIMLAPI_API_KEY`)
 - `WikipediaSearchTool`: Wikipedia search
 - `RipgrepTool`: Fast text search in files
 - `SearchDefinitionNamesTool`: Find code definitions
@@ -238,6 +240,7 @@ The React agent includes a comprehensive set of tools:
 export OPENAI_API_KEY="your-openai-key"
 export ANTHROPIC_API_KEY="your-anthropic-key"
 export DEEPSEEK_API_KEY="your-deepseek-key"
+export AIMLAPI_API_KEY="your-aimlapi-key"  # models as aimlapi/<model-id>, e.g. aimlapi/openai/gpt-4o-mini
 
 # Optional: Tool-specific keys
 export SERPAPI_API_KEY="your-serpapi-key"
